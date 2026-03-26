@@ -1,0 +1,10 @@
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\bin\Debug\tabuada.exe.config
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\bin\Debug\tabuada.exe
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\bin\Debug\tabuada.pdb
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.csproj.AssemblyReference.cache
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.Form1.resources
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.Properties.Resources.resources
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.csproj.GenerateResource.cache
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.csproj.CoreCompileInputs.cache
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.exe
+C:\Users\Kaique\Desktop\tabuada\tabuada\tabuada\obj\Debug\tabuada.pdb
